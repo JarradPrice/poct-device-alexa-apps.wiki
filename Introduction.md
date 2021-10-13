@@ -4,9 +4,9 @@
 
 ![/images/system-architecture.png](System architecture overview)
 
-[[images/system-architecture.png]]
+![[images/system-architecture.png]]
 
-[[/images/system-architecture.png]]
+![[/images/system-architecture.png]]
 
 ![Alt attribute text Here](images/system-architecture.png | width=100)
 

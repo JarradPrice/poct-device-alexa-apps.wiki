@@ -6,6 +6,8 @@
 
 ![text](../raw/master/images/system-architecture.png|width=100)
 
+
+
 ## Prerequisite Accounts
 This project requires these accounts.
 * GitHub

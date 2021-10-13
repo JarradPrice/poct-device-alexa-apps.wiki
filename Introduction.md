@@ -1,6 +1,8 @@
 ## System Architecture
 
-![alt](/poct-device-alexa-apps/images/sustem-architecture.png|width=100)
+![](../../blob/master/images/system-architecture.png)
+
+![alt](/poct-device-alexa-apps/images/system-architecture.png|width=100)
 
 ![poct-device-alexa-apps/images/system-architecture.png](System architecture overview)
 

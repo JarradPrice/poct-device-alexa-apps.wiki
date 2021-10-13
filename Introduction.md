@@ -4,6 +4,8 @@
 
 ![text](images/system-architecture.png)
 
+![](../raw/master/images/system-architecture.png)
+
 ## Prerequisite Accounts
 This project requires these accounts.
 * GitHub

@@ -1,4 +1,4 @@
-# System Architecture
+## System Architecture
 
 ![alt](/images/sustem-architecture.png | width=100)
 
@@ -10,7 +10,7 @@
 
 ![Alt attribute text Here](images/system-architecture.png | width=100)
 
-# Prerequisite Accounts
+## Prerequisite Accounts
 This project requires these accounts.
 * GitHub
 * Amazon Developer

@@ -1,14 +1,20 @@
 ## System Architecture
+The design makes use of four platforms:
+* GitHub
+* Amazon
+* Azure
+* Google
 
-[[images/system-architecture.png]]
 [[/images/system-architecture.png]]
 
-![](../../blob/master/images/system-architecture.png)
+### GitHub
+This platform is responsible for storing the codebase. Each of the other platforms' code is contained within one GitHub repository. Having one repository makes it easier to manage each platform's codebase and provides a central location for updating documentation and monitoring updates. But the foremost leading advantage that GitHub provides is its relatively new auto deployment solution, GitHub Actions. This tool automates the software workflows for deployment of the system components, whenever any of a platform's code is updated by a Git commit the Actions workflow runs and deploys the new code.
 
+### Amazon
+Amazon’s voice assistant was chosen as the platform of choice and as such Amazon hosts the Alexa Skill which parses user questions.
 
-## Prerequisite Accounts
-This project requires these accounts.
-* GitHub
-* Amazon Developer
-* Microsoft Azure
-* Google
+### Azure
+Microsoft’s Azure platform serves as the host for the endpoint and database solutions.
+
+### Google
+Google Sheets acts as the user friendly interface for end users to update the questions and responses easily without having to touch any actual code. This sheet is dependent on Google's script tool Google Apps Script which provides the necessary functionality to export questions to the Azure Skill code and responses to the Cosmos DB.

@@ -1,5 +1,7 @@
 ## System Architecture
 
+![system-architecture](images/system-architecture.png)
+
 ![](../../blob/master/images/system-architecture.png)
 
 ![alt](/poct-device-alexa-apps/images/system-architecture.png|width=100)
@@ -10,7 +12,7 @@
 
 ![[/images/system-architecture.png]]
 
-![Alt attribute text Here](images/system-architecture.png|width=100)
+![Alt attribute text Here](../../images/system-architecture.png|width=100)
 
 <img src="images/system-architecture.png">
 

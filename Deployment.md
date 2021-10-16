@@ -48,8 +48,33 @@ The next steps require that node be installed https://nodejs.org/en/
 
 ## Azure
 
-## Google Apps Script/Sheet
-For Google Apps Script we need 6 secrets.
+## Google 
+### Google Sheet
+These steps are to get the Google Sheet for easily managing the Alexa Skill.
+1. Open [this](https://docs.google.com/spreadsheets/d/1-el-S50zTPPoS5H0NTstLvtrbgpkdUm7r8N9_8uhlu8/edit?usp=sharing) link which will take you to the already formatted Sheet
+2. Click File > Make a copy  
+Completing configuration involves filling the fields in the 'CONFIG' page as shown in the image below.  
+[[/images/config-sheet-page-screenshot]]
+1. Open [this](https://github.com/settings/tokens/new?scopes=repo) page to create a new personal access token
+**NOTE: You can set the expiration date to whatever you want but note down the date as when the token expires the Google Sheet will stop functioning correctly**  
+2. Copy the created token and paste it into the 'Token" field in the Configuration Sheet
+3. Now to fill the other GitHub variabls:
+* Owner is the GitHub username of the account hosting the repository
+* Repo is the name of the repository
+* Username is the GitHub username of the account which generated the access token
+* Token was created in step 1.
+* Branch is the name of the branch to commit to (by default 'dev')
+* Commit email is the email of the GitHub account which generated the access token  
+
+The final step is to enable the Google Apps Script and export answers as database entries are not included in the repository template.
+1. Click EXPORT TOOLS > Export Answers
+2. Click Continue, Google will say that it hasn't verified the app, click Advanced > Go to SheetsManagementServices (unsafe)
+3. Google will display the required permissions click "Allow" 
+**NOTE: The code that the Apps Script is running can be verified at any time by going to Tools > Script editor in the Sheet**  
+4. Click EXPORT TOOLS> Export Answers again a sidebar will then pop up, now using the Answers sheet export add entries to the database
+
+### Google Apps Script
+These steps are not neccessary for the functioning of the system but enable automatic deployment workflow for developing the Sheet behind code scripts. For Google Apps Script we need 6 secrets.
 1. Open [this](https://script.google.com/home/usersettings) page and enable "Google Apps Script API"
 2. Open cmd and run the following command  
 `npm install -g @google/clasp`  
@@ -65,7 +90,7 @@ For Google Apps Script we need 6 secrets.
 * id_token becomes GAS_ID_TOKEN
 * clientId becomes GAS_CLIENT_ID
 * clientSecret becomes GAS_CLIENT_SECRET
-8. To get the script ID navigate to the online Apps Script Console > Project Settings > Script ID, this becomes GAS_SCRIPT_ID
+8. To get the script ID navigate to the Google Sheet and click Tools > Script editor then in the sidebar click Project Settings > Script ID > Copy, this becomes GAS_SCRIPT_ID  
 
 ##
 At the end your secrets list should look like this:

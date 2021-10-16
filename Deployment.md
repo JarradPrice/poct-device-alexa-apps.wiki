@@ -54,7 +54,7 @@ These steps are to get the Google Sheet for easily managing the Alexa Skill.
 1. Open [this](https://docs.google.com/spreadsheets/d/1-el-S50zTPPoS5H0NTstLvtrbgpkdUm7r8N9_8uhlu8/edit?usp=sharing) link which will take you to the already formatted Sheet
 2. Click File > Make a copy  
 Completing configuration involves filling the fields in the 'CONFIG' page as shown in the image below.  
-[[/images/config-sheet-page-screenshot]]
+[[/images/config-sheet-page-screenshot.png]]
 1. Open [this](https://github.com/settings/tokens/new?scopes=repo) page to create a new personal access token
 **NOTE: You can set the expiration date to whatever you want but note down the date as when the token expires the Google Sheet will stop functioning correctly**  
 2. Copy the created token and paste it into the 'Token" field in the Configuration Sheet

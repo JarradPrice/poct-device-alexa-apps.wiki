@@ -136,3 +136,12 @@ These steps are not neccessary for the functioning of the system but enable auto
 ##
 At the end your secrets list should look like this:
 [[/images/secrets-screenshot.png]]
+
+## Final Steps
+Navigate to the Actions screen for the repository. 
+1. Click "Build and deploy dotnet core app to Azure Function App - azure-endpoint" in the list of workflows. Click "Run workflow", "Run workflow"
+2. Click "Push Google Apps Script code to script ID - spreadsheet-gas" in the list of workflows. Click "Run workflow", "Run workflow"
+3. Click "Alexa Skill Beta - create, start, update, and invite emails" in the list of workflows. Click "Run workflow", enter the email to send link to in "Tester email" input field then "Run workflow"
+4. Optionally click "Alexa Skill Submit - test, deploy, and submit Skill" in the list of workflows. Click "Run workflow", "Run workflow"
+  
+If any of these workflow runs fail, click on it to see if you can discern the reason in the error logs. When in doubt re-insert relevant repositroy secrets and redo steps for workflow targeted platform.

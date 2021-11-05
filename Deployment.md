@@ -1,4 +1,4 @@
-To successfully deploy this project and enable its DevOps CI/CD pipeline each platform has to be set up and the correct repository secrets added. This pipeline makes use of **15** secrets, these values are stored as repositroy secrets as to not leak potentially sensitive information from being a public repo.
+To successfully deploy this project and enable its DevOps CI/CD pipeline each platform has to be set up and the correct repository secrets added. This pipeline makes use of **15** secrets, these values are stored as repository secrets as to not leak potentially sensitive information from being a public repo.
 
 We will setup the platforms in this order:
 1. GitHub

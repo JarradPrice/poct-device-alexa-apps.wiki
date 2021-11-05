@@ -104,11 +104,11 @@ The Google technology used for this project is their spreadsheet service Google 
 ### Google Sheet
 These steps are to get the Google Sheet for easily managing the Alexa Skill.
 1. Sign into your Google Account  
-2. Open [this](https://docs.google.com/spreadsheets/d/1-el-S50zTPPoS5H0NTstLvtrbgpkdUm7r8N9_8uhlu8/edit?usp=sharing) link which will take you to the already formatted Sheet
+2. Open [this](https://docs.google.com/spreadsheets/d/1miT7Bp0yzfolB2QLrKN0rcxhHCOB5i_lslZNzAKxSmM/edit?usp=sharing) link which will take you to the already formatted Sheet
 3. Click File > Make a copy, saving to your Google Drive  
   
 Completing setup of the sheet involves filling the fields in the 'CONFIG' page as shown in the image below.  
-[[/images/config-sheet-page-screenshot.png]]
+[[/images/config-sheet-page-screenshot.png]]  
 First the Azure variables.   
 1. AZURE_HOST is the title of the Azure Function created earlier  
 2. API_HOST is DatabaseAccessHttpTrigger

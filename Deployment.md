@@ -15,7 +15,7 @@ These accounts are required.
 
 # Setup
 
-## Github
+## GitHub
 The first step for everything is to create your own repository from this repository https://github.com/JarradPrice/poct-device-alexa-apps/generate. When creating ensure to tick the 'Include all branches' checkbox.  
 As we go through each following step there will be secrets to add to your new repository. To add a secret go to the repository page in GitHub, select Settings > Secrets > Add a new secret.
 
@@ -37,7 +37,7 @@ The next steps require that node be installed https://nodejs.org/en/
 `npm install -g ask-cli`  
 5. Next run  
 `ask configure`  
-6. In the terminal select \[defualt\] under 'Profile'
+6. In the terminal select \[default\] under 'Profile'
 7. This will open a new tab in your browser where you are to sign in using the same account that the Alexa skill is hosted with
 8. It will ask if you want to link your AWS account, input 'n'
 9. Now we need to navigate to the cli_config in your file explorer, it should be something like:  
@@ -133,7 +133,7 @@ The final step is to enable the Google Apps Script and export answers. This is r
 4. Afterwards again click EXPORT TOOLS > Export Answers and a sidebar will pop up. Use the Answers sheet to add entries to the database
 
 ### Google Apps Script
-These steps are not neccessary for the functioning of the system but enable automatic deployment workflow for developing the Sheet's behind code scripts. For Google Apps Script we need 6 secrets.
+These steps are not necessary for the functioning of the system but enable automatic deployment workflow for developing the Sheet's behind code scripts. For Google Apps Script we need 6 secrets.
 1. Open [this](https://script.google.com/home/usersettings) page and enable 'Google Apps Script API'
 2. Open cmd and run the following command  
 `npm install -g @google/clasp`  

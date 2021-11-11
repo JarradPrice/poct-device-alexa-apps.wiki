@@ -129,7 +129,7 @@ The final step is to enable the Google Apps Script and export answers. This is r
 1. Click EXPORT TOOLS > Export Answers
 2. An 'Authorization Required' dialog will appear, click Continue, Google will say that it hasn't verified the app, click Advanced > Go to SheetsManagementServices (unsafe)
 3. Google will display the required permissions click 'Allow'  
-**NOTE: The code that the Apps Script is running can be verified at any time by going to Extensions > Apps Script in the Sheet**   
+**NOTE: The code that the Apps Script is running can be verified at any time by going to Tools > Script editor (can also be Extensions > Apps Script) in the Sheet**   
 4. Afterwards again click EXPORT TOOLS > Export Answers and a sidebar will pop up. Use the Answers sheet to add entries to the database
 
 ### Google Apps Script
